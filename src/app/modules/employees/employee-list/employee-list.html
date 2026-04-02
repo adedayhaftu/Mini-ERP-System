@@ -1,0 +1,26 @@
+<div class="employee-container">
+  <div class="employee-header">
+    <h2>Team Members</h2>
+    <span class="badge">{{ employees.length || 0 }} employees</span>
+  </div>
+
+  <div *ngIf="loading" class="loading">
+    <div class="spinner"></div>
+    <p>Fetching team...</p>
+  </div>
+
+  <div *ngIf="!loading && employees.length" class="employee-grid">
+    <div *ngFor="let emp of employees" class="employee-card">
+      <div class="avatar">{{ emp.name?.charAt(0) || '?' }}</div>
+      <div class="employee-info">
+        <h3 class="employee-name">{{ emp.name || 'Unknown' }}</h3>
+        <p class="employee-email">{{ emp.email || 'No email' }}</p>
+        <span class="employee-id">#{{ emp.id }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && !employees.length" class="empty-state">
+    <p>No team members found</p>
+  </div>
+</div>

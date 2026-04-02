@@ -1,0 +1,144 @@
+.employee-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.employee-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #fef3c7; 
+}
+
+.employee-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #78350f; 
+  font-weight: 600;
+}
+
+.badge {
+  background: linear-gradient(135deg, #fcd34d, #fde68a); 
+  color: #78350f;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(252, 211, 77, 0.4);
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  color: #92400e;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #fef3c7;
+  border-top-color: #f59e0b; 
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 12px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.employee-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: #fffbeb;
+  border: 2px solid #fde68a; 
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(245, 158, 11, 0.15); 
+}
+
+.employee-card:hover {
+  border-color: #f59e0b; 
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.25); 
+  transform: translateY(-2px);
+  background: #fef3c7; 
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f59e0b, #fbbf24); 
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4); 
+}
+
+.employee-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.employee-name {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #78350f; 
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.employee-email {
+  margin: 0 0 8px 0;
+  font-size: 0.85rem;
+  color: #92400e; 
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.employee-id {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: #b45309; 
+  background: #fef3c7; 
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #92400e;
+  background: #fffbeb; 
+  border-radius: 12px;
+  border: 2px dashed #fcd34d;
+}
+
+.employee-card:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.2);
+}
